@@ -13,7 +13,7 @@ const Home = () => {
   const handleButtonClick = (section : any) => {
     setSelectedSection(section);
   };
-
+//s
   const handleClose = () => {
     setSelectedSection(null);
   };
